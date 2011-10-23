@@ -1,3 +1,4 @@
+For full documentaion see http://iroffer.dinoex.de/projects/iroffer
 
 This is an improved version of iroffer.  
 The unmodifed version can be found at http://iroffer.org/  
