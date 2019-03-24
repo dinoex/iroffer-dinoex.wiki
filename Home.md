@@ -1,21 +1,21 @@
-For full dokumentation see http://iroffer.dinoex.de/projects/show/iroffer
+For full dokumentation see https://project.iroffer.net/projects/iroffer/
 
 This is an improved version of iroffer.  
-The unmodifed version can be found at http://iroffer.org/  
+The unmodifed version can be found at https://web.archive.org/web/20161003214603/http://iroffer.org/
   
-See "modDinoex.README":http://iroffer.dinoex.net/modDinoex.README for changelog and features.  
+See "modDinoex.README":https://iroffer.net/modDinoex.README for changelog and features.  
   
-Eine deutsche Anleitung gibt es auf http://wiki.fan-sub.de/index.php?title=Iroffer_Tutorial  
-Hier die Befehle für den Admin http://wiki.fan-sub.de/index.php?title=Iroffer_Kommandos  
-Und die Wunschliste den Verbesserungen http://wiki.fan-sub.de/index.php?title=Iroffer_Wunschliste  
+Eine deutsche Anleitung gibt es auf https://wiki.fan-sub.de/index.php?title=Iroffer_Tutorial  
+Hier die Befehle für den Admin https://wiki.fan-sub.de/index.php?title=Iroffer_Kommandos  
+Und die Wunschliste den Verbesserungen https://wiki.fan-sub.de/index.php?title=Iroffer_Wunschliste  
   
 Suggestions and feeback welcome, visit me on:  
 \#dinoex on irc.euirc.net  
 \#dinoex on irc.otakubox.de  
 \#dinoex on irc.rizon.net  
   
-"Overview of features":http://iroffer.dinoex.net/modDinoex.README  
-"Übersicht der Erweiterungen":http://iroffer.dinoex.net/modDinoex.LIESMICH  
+"Overview of features":https://iroffer.net/modDinoex.README  
+"Übersicht der Erweiterungen":https://iroffer.net/modDinoex.LIESMICH  
   
   
 ## LICENSE  
@@ -23,15 +23,14 @@ Suggestions and feeback welcome, visit me on:
 Due to restrictive license of the GPL you are not allowed to distribute binaries that are linked against OpenSSL.  
 Please make sure if you distribute binaries, that "libcurl" is not linked with OpenSSL too.  
 To get a full featured version you have to build it yourself.  
-See http://iroffer.dinoex.net/LICENSE.txt for details.  
+See https://iroffer.net/LICENSE.txt for details.  
   
-If you include other modules, check http://www.gnu.org/licenses/gpl-faq.html#AllCompatibility  
+If you include other modules, check https://www.gnu.org/licenses/gpl-faq.html#AllCompatibility
   
 ## Donations  
   
 Iroffer-dinoex is free and open source, for personal and cooperate use.  
-If you like donate you can contact me per mail or use PayPal Donations.  
-You can use the button on this page: http://anime.dinoex.net/paypal.html  
+If you like donate you can contact me per mail or use PayPal Donations.    
   
 ## Updating to a new version
   
